@@ -1,7 +1,7 @@
 CC = gcc
 CFLAGS = -std=c11 -Wall -Wextra -Werror
 
-CAT_TARGET = s21_cat
+CAT_TARGET = cat
 CAT_SOURCES = cat.c
 
 $(CAT_TARGET) : $(CAT_SOURCES)

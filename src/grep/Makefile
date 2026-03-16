@@ -1,7 +1,7 @@
 CC = gcc
 CFLAGS = -std=c11 -Wall -Wextra -Werror -D_GNU_SOURCE
 
-GREP_TARGET = s21_grep
+GREP_TARGET = grep
 GREP_SOURCES = grep.c
 
 $(GREP_TARGET) : $(GREP_SOURCES)
